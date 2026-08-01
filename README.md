@@ -171,9 +171,7 @@ Total Items                    : 5
 ## 👤 Author
 
 **M. Ahsan Idrees**
-
-- 🐙 GitHub: [@your-username](https://github.com/ahsanidreesnns8)
-- 💼 LinkedIn: [Your Name](www.linkedin.com/in/m-ahsan-idrees-664126329)
+Cybersecurity Student, UET Lahore 
 - 📧 Email: ahsanidreesnns8@gmail.com
 
 If you found this project helpful, consider giving it a ⭐ on GitHub!
